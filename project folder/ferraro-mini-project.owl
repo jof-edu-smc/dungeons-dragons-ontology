@@ -1,0 +1,1811 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/"
+     xml:base="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/"
+     xmlns:dbo="http://dbpedia.org/ontology/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:schema="http://schema.org/">
+    <owl:Ontology rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#description -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#description"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#appearsIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#appearsIn">
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasAlignment -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasAlignment">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasAuthor -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasAuthor">
+        <owl:inverseOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#isAuthorOf"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Author"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass">
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace">
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#isAuthorOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#isAuthorOf">
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Author"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#originatesFrom -->
+
+    <owl:ObjectProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#originatesFrom">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:range rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#City"/>
+        <rdfs:range rdf:resource="https://www.wikidata.org/wiki/Q1964689"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AArmor_Type -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AArmor_Type">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasArmorType</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AAuthor -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AAuthor">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>originalAuthor</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ACanon -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ACanon">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AFeatures"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasClassAbility</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Group -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Group">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AIs_Class"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasClassGroup</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasEquipment</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment_Cost -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment_Cost">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>isEquipmentCost</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AFeatures -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AFeatures">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasFeatures</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AHas_processing_error -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AHas_processing_error">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasProcessingError</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AHas_query -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AHas_query">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasQuery</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AHit_Dice -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AHit_Dice">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>usesHitDice</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AIs_Class -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AIs_Class">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>isClass</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ALength -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ALength">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasLength</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Ability -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Ability">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasMCAbility</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Armor -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Armor">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>usesMCArmor</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Proficiencies -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Proficiencies">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasMCProficiencies</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Spell_Slots -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Spell_Slots">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasNumberOfSpellSlots</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AModification_date-23aux -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AModification_date-23aux">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasModificationDate</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasName</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AOneDnD_Playtest -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AOneDnD_Playtest">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>inOneDnDPlaytest</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3APublication -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3APublication">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>inPublication</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASave -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASave">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasSave</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill">
+        <rdfs:subPropertyOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasSkill</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASortText -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASortText">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>SortText</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASummary -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASummary">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AName"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>Summary</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ATools -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ATools">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>Tools</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AUnearthed_Arcana -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AUnearthed_Arcana">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>UnearthedArcana</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AWeapon -->
+
+    <owl:DatatypeProperty rdf:about="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AWeapon">
+        <rdfs:subPropertyOf rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>hasWeapon</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty -->
+
+    <owl:DatatypeProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClassProperty">
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#numberOfSiblings -->
+
+    <owl:DatatypeProperty rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#numberOfSiblings">
+        <rdfs:domain rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <rdfs:domain rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:label>numberOfSiblings</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Artificial_Human -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Artificial_Human">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Author -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Author">
+        <owl:equivalentClass rdf:resource="http://www.wikidata.org/entity/P50"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#isAuthorOf"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character">
+        <owl:equivalentClass rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#originatesFrom"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#City"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.wikidata.org/entity/Q365834"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#appearsIn"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#City -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#City">
+        <owl:equivalentClass rdf:resource="https://www.wikidata.org/wiki/Q1964689"/>
+        <rdfs:subClassOf rdf:resource="https://www.wikidata.org/wiki/Q1964689"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Deity -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Deity">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#DndBook">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasAuthor"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Author"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Dragonborn -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Dragonborn">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Dragonborn</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Drow -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Drow">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Drow</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Dwarf -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Dwarf">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Dwarf</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Elf</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Gnome -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Gnome">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Gnome</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Half-Elf -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Half-Elf">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label>Half-Elf</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Half-Orc -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Half-Orc">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Orc"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                        <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Orc"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label>Half-Orc</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Halfling -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Halfling">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Halfling</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Hero -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Hero">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+        <owl:disjointWith rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Villain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#High-Elf -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#High-Elf">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>High-Elf</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Human</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Lich -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Lich">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#MulticlassCharacter -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#MulticlassCharacter">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Orc -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Orc">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Orc</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race">
+        <rdfs:label>Character Race</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Tiefling -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Tiefling">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+        <rdfs:label>Tiefling</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Villain -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Villain">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#chaotic_evil -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#chaotic_evil">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Villain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#chaotic_good -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#chaotic_good">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Hero"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#chaotic_neutral -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#chaotic_neutral">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#lawful_evil -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#lawful_evil">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Villain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#lawful_good -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#lawful_good">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Hero"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#lawful_neutral -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#lawful_neutral">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#neutral_evil -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#neutral_evil">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Villain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#neutral_good -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#neutral_good">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Hero"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#neutral_neutral -->
+
+    <owl:Class rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#neutral_neutral">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Alignment"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.wikidata.org/entity/P50 -->
+
+    <owl:Class rdf:about="http://www.wikidata.org/entity/P50"/>
+    
+
+
+    <!-- http://www.wikidata.org/entity/Q365834 -->
+
+    <owl:Class rdf:about="http://www.wikidata.org/entity/Q365834">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+    </owl:Class>
+    
+
+
+    <!-- https://www.wikidata.org/wiki/Q1964689 -->
+
+    <owl:Class rdf:about="https://www.wikidata.org/wiki/Q1964689">
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#City"/>
+        <rdf:description>fictional-city</rdf:description>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf"/>
+            </owl:Restriction>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Half-Elf"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Elf"/>
+            </owl:Restriction>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+            </owl:Restriction>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Orc"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Half-Orc"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Human"/>
+            </owl:Restriction>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasRace"/>
+                <owl:someValuesFrom rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Orc"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Race"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#CharacterClass"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#MulticlassCharacter"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S5</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment_Cost"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment_Cost"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S8</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AFeatures"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AFeatures"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S7</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Armor"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Armor"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S10</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Spell_Slots"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AMC_Spell_Slots"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S12</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASave"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASave"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S11</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASkill"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S13</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASummary"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ASummary"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S6</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ATools"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3ATools"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S4</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AWeapon"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AWeapon"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AArmor_Type"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AArmor_Type"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S2</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S9</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AClass_Ability"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S3</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.jonathanoferraro.com/ontologies/2026/4/dnd-books-ontology#hasClass"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/k"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://dnd-wiki.org/wiki/Special:URIResolver/Property-3AEquipment"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jonathanferraro/ontologies/2026/3/ferraro-mini-project/v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
